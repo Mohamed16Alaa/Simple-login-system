@@ -1,0 +1,49 @@
+<html>
+    <head>
+
+        <link rel="stylesheet" href="css/all.min.css">
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body class="vh-100 main-bg" >
+        <nav class="navbar navbar-expand-lg d-none " id="Navbary">
+            <div class="container d-flex justify-content-between">
+              <a class="navbar-brand text-white fs-4" href="#">SMART LOGIN</a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <button class="btn btn-outline-warning" id="logoutbtn" onclick="Logout()">Logout</button>
+            </div>
+          </nav>
+        
+        <div class="container py-5 text-center d-none" id="Home">
+            <div class="loginPage main-bg shadowing p-5 w-75 m-auto ">
+                <h1>Welcome <span id="homecon"></span></h1>
+            </div>
+        </div>
+        <div class="container py-5 text-center d-block" id="SignInPage">
+            <div class="loginPage main-bg shadowing p-5 w-75 m-auto ">
+                <h1>Smart Login System</h1>
+                <input type="text" placeholder="Enter your email" id="emailInput" class="form-control my-3">
+                <input type="text" placeholder="Enter your pasword" id="passInput" class="form-control my-3">
+                <button class="w-100 btn btn-outline-info my-3" id="sumbnitBtni" onclick="signIn()">Login</button>
+                <p class="text-white">Don't have an account? <a class="text-white" id="signUpBtn" href="#SignUpPage" onclick="ShowSignUp()">Sign Up</a></p>
+            </div>
+        </div>
+        <div class="container py-5 text-center d-none" id="SignUpPage">
+            <div class="loginPage main-bg shadowing p-5 w-75 m-auto ">
+                <h1>Smart Login System</h1>
+                <input type="text" placeholder="Enter your name" id="unameInput" class="form-control my-3">
+                <input type="text" placeholder="Enter your email" id="uemailInput" class="form-control my-3">
+                <input type="text" placeholder="Enter your pasword" id="upassInput" class="form-control my-3">
+                <button class="w-100 btn btn-outline-info my-3" id="sumbnitBtnu" onclick="signUp()">Sign Up</button>
+                <p class="text-white">You have an account? <a class="text-white" id="signInBtn" href="#SignInPage" onclick="ShowSignIn()">Sign In</a></p>
+            </div>
+        </div>
+        
+
+
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/index.js"></script>
+    </body>
+</html>
